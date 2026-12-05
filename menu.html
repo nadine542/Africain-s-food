@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu |Africain's food, cuisine africaine à Cotonou</title>
+  <meta name="description" content="Découvrez notre menu de cuisine africaine à Cotonou et commandez en ligne via WhatsApp.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo" aria-label="Africain's food, accueil">
+      <img src="logo.jpg" alt="Logo du restaurant" width="48" height="48">
+      <span> Africain's food</span></span>
+    </a>
+
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+      <span class="sr-only">Ouvrir le menu</span>
+      <span aria-hidden="true">☰</span>
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="reservation.html">Réservation</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="menu-intro">
+      <h1>Notre menu</h1>
+      <p class="info-livraison">
+        Nos plats sont <strong>livrés à domicile</strong>. Pour récupérer votre commande au restaurant,
+        écrivez <strong>« Retrait au restaurant »</strong> dans le champ « Adresse » du formulaire.
+      </p>
+    </section>
+
+    <section class="menu-grid" aria-label="Liste des plats">
+
+      <article class="card plat" id="kedjenou">
+        <img src="kedjenou.jpg" alt="Poulet kedjenou servi dans une marmite en terre" loading="lazy">
+        <div class="card-body">
+          <h2>Poulet kedjenou</h2>
+          <p class="description">Poulet mijoté lentement avec tomates, oignons et épices.</p>
+          <p class="prix">3 500 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Poulet kedjenou" data-prix="3500">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="poisson-braise">
+        <img src="attieke_poisson.jpg" alt="Poisson braisé accompagné d'attiéké" loading="lazy">
+        <div class="card-body">
+          <h2>Poisson braisé et attiéké</h2>
+          <p class="description">Poisson grillé au charbon, servi avec de l'attiéké et une sauce piquante.</p>
+          <p class="prix">4 000 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Poisson braisé et attiéké" data-prix="4000">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="akassa">
+        <img src="akassa_sauce_graine.jpg" alt="Akassa servi avec une sauce graine" loading="lazy">
+        <div class="card-body">
+          <h2>Akassa et sauce graine</h2>
+          <p class="description">Pâte de maïs fermentée, accompagnée d'une sauce graine onctueuse.</p>
+          <p class="prix">3 000 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Akassa et sauce graine" data-prix="3000">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="riz-arachide">
+        <img src="riz_sauce_arrachide.jpg" alt="Riz accompagné de sauce à l'arachide" loading="lazy">
+        <div class="card-body">
+          <h2>Riz sauce arachide</h2>
+          <p class="description">Riz blanc et sauce crémeuse à la pâte d'arachide, poulet ou bœuf au choix.</p>
+          <p class="prix">2 500 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Riz sauce arachide" data-prix="2500">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="pate-gombo">
+        <img src="pate_sauce_gombo.jpg" alt="Pâte de manioc avec sauce gombo" loading="lazy">
+        <div class="card-body">
+          <h2>Pâte et sauce gombo</h2>
+          <p class="description">Pâte de manioc servie avec une sauce gombo aux poissons fumés.</p>
+          <p class="prix">2 500 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Pâte et sauce gombo" data-prix="2500">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="aloko">
+        <img src="alloco.jpg" alt="Bananes plantains frites dorées" loading="lazy">
+        <div class="card-body">
+          <h2>Aloko</h2>
+          <p class="description">Bananes plantains frites, croustillantes et légèrement sucrées.</p>
+          <p class="prix">1 000 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Aloko" data-prix="1000">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="igname-pilee">
+        <img src="igname_sauce_tomate.jpg" alt="Igname pilée servie avec sauce tomate" loading="lazy">
+        <div class="card-body">
+          <h2>Igname pilée et sauce tomate</h2>
+          <p class="description">Igname pilée au mortier, nappée d'une sauce tomate relevée.</p>
+          <p class="prix">2 500 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Igname pilée et sauce tomate" data-prix="2500">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="brochettes-boeuf">
+        <img src="brochette_de_boeuf.jpg" alt="Brochettes de bœuf épicées grillées" loading="lazy">
+        <div class="card-body">
+          <h2>Brochettes de bœuf</h2>
+          <p class="description">Bœuf épicé grillé au feu de bois, servi avec des oignons et du piment.</p>
+          <p class="prix">2 000 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Brochettes de bœuf" data-prix="2000">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="riz-jollof">
+        <img src="riz_jollof.jpg" alt="Riz jollof fumé dans un plat" loading="lazy">
+        <div class="card-body">
+          <h2>Riz jollof</h2>
+          <p class="description">Riz cuit dans une sauce tomate poivrée, avec une légère note fumée.</p>
+          <p class="prix">2 500 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Riz jollof" data-prix="2500">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="soupe-arachide">
+        <img src="soupe_arrachide.jpg" alt="Soupe à l'arachide avec viande" loading="lazy">
+        <div class="card-body">
+          <h2>Soupe d'arachide</h2>
+          <p class="description">Soupe onctueuse à l'arachide, mijotée avec viande et légumes.</p>
+          <p class="prix">3 000 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Soupe d'arachide" data-prix="3000">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="sauce-feuille">
+        <img src="sauce_feuille_crevette.jpg" alt="Sauce feuille aux crevettes servie avec du riz" loading="lazy">
+        <div class="card-body">
+          <h2>Sauce feuille aux crevettes</h2>
+          <p class="description">Sauce aux feuilles vertes, crevettes séchées et huile de palme.</p>
+          <p class="prix">3 000 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Sauce feuille aux crevettes" data-prix="3000">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="haricots-niebe">
+        <img src="haricot_plantain.jpg" alt="Haricots niébé accompagnés de plantain" loading="lazy">
+        <div class="card-body">
+          <h2>Haricots niébé et plantain</h2>
+          <p class="description">Haricots niébé en sauce, servis avec du plantain mûr.</p>
+          <p class="prix">1 500 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Haricots niébé et plantain" data-prix="1500">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="poulet_yassa">
+        <img src="poulet_yassa.jpg" alt="Poulet yassa aux oignons caramélisés" loading="lazy">
+        <div class="card-body">
+          <h2>Poulet yassa</h2>
+          <p class="description">Poulet mariné au citron et à la moutarde, aux oignons caramélisés.</p>
+          <p class="prix">3 500 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Poulet yassa" data-prix="3500">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="tilapia-grille">
+        <img src="tilapia_grille.jpg" alt="Tilapia grillé entier avec légumes" loading="lazy">
+        <div class="card-body">
+          <h2>Tilapia grillé</h2>
+          <p class="description">Tilapia entier grillé, mariné aux épices et servi avec des légumes sautés.</p>
+          <p class="prix">3 500 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Tilapia grillé" data-prix="3500">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="crevettes-ail">
+        <img src="crevette_saute.jpg" alt="Crevettes sautées à l'ail et au persil" loading="lazy">
+        <div class="card-body">
+          <h2>Crevettes sautées à l'ail</h2>
+          <p class="description">Crevettes sautées au beurre, à l'ail et au piment.</p>
+          <p class="prix">4 500 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Crevettes sautées à l'ail" data-prix="4500">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="thieboudienne">
+        <img src="riz_poisson.jpg" alt="Riz au poisson servi dans un grand plat" loading="lazy">
+        <div class="card-body">
+          <h2>Riz au poisson</h2>
+          <p class="description">Riz cuit dans une sauce tomate avec poisson, légumes et épices.</p>
+          <p class="prix">3 500 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Riz au poisson" data-prix="3500">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="akara">
+        <img src="akara.jpg" alt="Beignets de haricots dorés" loading="lazy">
+        <div class="card-body">
+          <h2>Akara</h2>
+          <p class="description">Beignets de niébé frits, croustillants à l'extérieur, moelleux à l'intérieur.</p>
+          <p class="prix">500 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Akara" data-prix="500">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="foutou-banane">
+        <img src="foutou_sauce_arachide.jpg" alt="Foutou de banane avec sauce arachide" loading="lazy">
+        <div class="card-body">
+          <h2>Foutou banane et sauce arachide</h2>
+          <p class="description">Foutou de banane plantain servi avec une sauce arachide au poulet.</p>
+          <p class="prix">3 000 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Foutou banane et sauce arachide" data-prix="3000">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="capitaine-braise">
+        <img src="capitaine_braise.jpg" alt="Filet de capitaine braisé avec piment" loading="lazy">
+        <div class="card-body">
+          <h2>Capitaine braisé</h2>
+          <p class="description">Filet de capitaine grillé au charbon, sauce piment et oignons.</p>
+          <p class="prix">4 000 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Capitaine braisé" data-prix="4000">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="gateau-mais">
+        <img src="gateau_mais.jpg" alt="Gâteau de maïs sucré coupé en parts" loading="lazy">
+        <div class="card-body">
+          <h2>Gâteau de maïs</h2>
+          <p class="description">Gâteau moelleux au maïs et à la noix de coco, idéal en dessert.</p>
+          <p class="prix">1 000 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Gâteau de maïs" data-prix="1000">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="fufu-plantain">
+        <img src="fufu_banane.jpg" alt="Boule de fufu avec soupe" loading="lazy">
+        <div class="card-body">
+          <h2>Fufu et soupe</h2>
+          <p class="description">Fufu moelleux servi avec une soupe aux légumes et à la viande.</p>
+          <p class="prix">2 500 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Fufu et soupe" data-prix="2500">Commander</button>
+        </div>
+      </article>
+
+      <article class="card plat" id="ragout-poisson">
+        <img src="ragout_poisson.jpg" alt="Ragoût de poisson aux légumes" loading="lazy">
+        <div class="card-body">
+          <h2>Ragoût de poisson</h2>
+          <p class="description">Ragoût de poisson aux légumes et aux épices douces.</p>
+          <p class="prix">3 000 F CFA</p>
+          <button type="button" class="btn btn-primary btn-commander" data-plat="Ragoût de poisson" data-prix="3000">Commander</button>
+        </div>
+      </article>
+
+    </section>
+
+  </main>
+
+  
+  <dialog id="dialog-commande" aria-labelledby="commande-titre">
+    <form id="form-commande" method="dialog" novalidate>
+      <h2 id="commande-titre">Votre commande</h2>
+
+      <p class="recap">
+        <span>Plat :</span> <strong id="plat-nom"></strong><br>
+        <span>Prix unitaire :</span> <strong id="plat-prix"></strong>
+      </p>
+      <input type="hidden" name="plat" id="input-plat">
+      <input type="hidden" name="prix" id="input-prix">
+
+      <div class="form-row">
+        <label for="nom">Nom <span aria-hidden="true">*</span></label>
+        <input type="text" id="nom" name="nom" autocomplete="family-name" required>
+      </div>
+
+      <div class="form-row">
+        <label for="prenom">Prénom <span aria-hidden="true">*</span></label>
+        <input type="text" id="prenom" name="prenom" autocomplete="given-name" required>
+      </div>
+
+      <div class="form-row">
+  <label for="numero">Numéro de téléphone <span aria-hidden="true">*</span></label>
+        <input type="tel" id="numero" name="numero" autocomplete="tel" placeholder="Ex. 01 97 00 00 00" required>
+      </div>
+
+      <div class="form-row">
+        <label for="adresse">Adresse <span aria-hidden="true">*</span></label>
+        <textarea id="adresse" name="adresse" rows="2" placeholder="Adresse précise de livraison, ou « Retrait au restaurant »" required></textarea>
+      </div>
+
+      <div class="form-row">
+        <label for="quantite">Quantité <span aria-hidden="true">*</span></label>
+        <input type="number" id="quantite" name="quantite" min="1" max="50" value="1" required>
+      </div>
+
+      <div class="form-row">
+        <label for="heure">Heure souhaitée <span aria-hidden="true">*</span></label>
+        <input type="time" id="heure" name="heure" required>
+      </div>
+
+      <p class="form-error" role="alert" hidden></p>
+
+      <div class="form-actions">
+        <button type="button" class="btn btn-secondary" data-close-dialog>Annuler</button>
+        <button type="submit" class="btn btn-primary">Préparer le message WhatsApp</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer class="site-footer">
+    <p class="copyright">© 2026 Nom du restaurant. Maquette à des fins de démonstration.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

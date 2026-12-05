@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réservation | Africain's food, cuisine africaine à Cotonou</title>
+  <meta name="description" content="Réservez votre table dans notre restaurant de cuisine africaine à Cotonou, en quelques instants via WhatsApp.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo" aria-label="Africain's food, accueil">
+      <img src="logo.jpg" alt="Logo du restaurant" width="48" height="48">
+      <span>Africain's food</span>
+    </a>
+
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+      <span class="sr-only">Ouvrir le menu</span>
+      <span aria-hidden="true">☰</span>
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="reservation.html" aria-current="page">Réservation</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="reservation-intro">
+      <h1>Réserver une table</h1>
+      <p>
+        Vous souhaitez profiter de l'ambiance chaleureuse de notre restaurant ? Que ce soit pour un repas
+        en famille, une sortie entre amis ou une occasion spéciale, réservez votre table en quelques instants.
+        Nous serons ravis de vous accueillir.
+      </p>
+      <p class="info-reservation">
+        Votre demande est transmise par WhatsApp. Notre équipe vous répondra pour confirmer la disponibilité.
+      </p>
+    </section>
+
+    <section class="reservation-form-section" aria-labelledby="form-titre">
+      <h2 id="form-titre" class="sr-only">Formulaire de réservation</h2>
+
+      <form id="form-reservation" class="form-reservation" novalidate>
+
+        <div class="form-row">
+          <label for="res-nom">Nom <span aria-hidden="true">*</span></label>
+          <input type="text" id="res-nom" name="nom" autocomplete="family-name" required>
+        </div>
+
+        <div class="form-row">
+          <label for="res-prenom">Prénom <span aria-hidden="true">*</span></label>
+          <input type="text" id="res-prenom" name="prenom" autocomplete="given-name" required>
+        </div>
+
+        <div class="form-row">
+          <label for="res-numero">Numéro de téléphone <span aria-hidden="true">*</span></label>
+          <input type="tel" id="res-numero" name="numero" autocomplete="tel" placeholder="Ex. 01 97 00 00 00" required>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-row">
+            <label for="res-date">Date <span aria-hidden="true">*</span></label>
+            <input type="date" id="res-date" name="date" required>
+          </div>
+
+          <div class="form-row">
+ <label for="res-heure">Heure <span aria-hidden="true">*</span></label>
+ <input type="time" id="res-heure" name="heure" min="11:00" max="22:00" step="900" required>
+   <small class="aide">Ouvert de 11h à 22h</small>
+          </div>
+        </div>
+
+        <div class="form-row">
+  <label for="res-personnes">Nombre de personne
+  <span aria-hidden="true">*</span></label>
+  <input type="number" id="res-personnes" name="personnes" min="1" max="20" value="2" required>
+  <small class="aide">Pour un groupe de plus de 20 personnes, merci de nous contacter directement.</small>
+        </div>
+
+        <div class="form-row">
+          <label for="res-message">Message complémentaire <span class="facultatif">(facultatif)</span></label>
+          <textarea id="res-message" name="message" rows="3" placeholder="Allergies, occasion spéciale, préférence de placement…"></textarea>
+        </div>
+
+        <p class="form-error" role="alert" hidden></p>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Préparer le message WhatsApp</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="reservation-alt" aria-labelledby="alt-titre">
+      <h2 id="alt-titre">Vous préférez nous appeler ?</h2>
+      <p>
+        Par téléphone au <a href="tel:+2290142085510">+229 01 42 08 55 10</a>,
+        ou consultez <a href="contact.html">nos autres moyens de contact</a>.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+        <div class="footer-col">
+      <h2>Aficain'food</h2>
+      <p>vêdoko, Cotonou, Bénin</p>
+    </div>
+
+    <div class="footer-col">
+      <h2>Horaires</h2>
+      <p>Lundi – Samedi : 11h – 22h</p>
+      <p>Dimanche : 12h – 21h</p>
+    </div>
+
+    <div class="footer-col">
+      <h2>Contact</h2>
+      <p><a href="tel:+229 0142085510">+229 01 42 08 55 10</a></p>
+      <p><a href="contact.html">Autres moyens de contact</a></p>
+    </div>
+
+    <div class="footer-col">
+      <h2>Suivez-nous</h2>
+      <ul class="social">
+        <li><a href="https://www.facebook.com/share/14zPrfs6o8j/" aria-label="Facebook">Facebook</a></li>
+        <li><a href="https://www.instagram.com/nadineadjovi908?evlk=MWRqNzFiZWN5azVmcg==" aria-label="Instagram">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@dianewebstudio?_r=1&_t=ZS-9ByTB5NkjZv" aria-label="TikTok">TikTok</a></li>
+      </ul>
+    </div>
+    <p class="copyright">© 2026 Nom du restaurant. Maquette à des fins de démonstration.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
